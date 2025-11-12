@@ -1,0 +1,585 @@
+____________________________________________________________
+Verificação das Notícias na Estrutura da Lotep
+Data do Teste: 12/11/2025 12:07:43
+
+1. Lotep promove conscientização sobre Jogo Responsável no Encontro Paraibano das Guardas Municipais (Presente na Estrutura)
+
+2. Lotep atinge 1.000 termos de autorização de planos de jogos (Presente na Estrutura)
+
+3. Lotep participa da abertura do Seminário “Arte e Empreendedorismo Feminino com Sabor Paraibano” (Presente na Estrutura)
+
+4. Lotep apoia o XXVI Encontro Nacional dos Estudantes de Arquivologia (ENEArq) na UFPB (Presente na Estrutura)
+
+5. Aviso de dispensa em razão de valor: dedetização e limpeza de caixa d´água (Presente na Estrutura)
+
+6. Aviso de dispensa em razão de valor: emissão de Certificado Digital (Presente na Estrutura)
+
+7. Lotep incentiva com patrocínio à Corrida do Servidor (Presente na Estrutura)
+
+8. Lotep apoia evento em comemoração ao Dia do Servidor Público no Centro Administrativo Estadual (Presente na Estrutura)
+
+9. LOTEP apoia evento de aniversário da AAPD-PB em celebração à inclusão paradesportiva (Presente na Estrutura)
+
+10. Lotep defende fortalecimento das loterias estaduais e protagonismo social no BiS Brasília 2025 (Presente na Estrutura)
+
+11. LOTEP recebe jogadoras paraibanas finalistas da Taça das Favelas Brasil 2025 (Presente na Estrutura)
+
+12. Lotep apoia o  2° Curso de Prevenção Criminal pelo Design Ambiental (Presente na Estrutura)
+
+13. Lotep firma parceria com a ONG Amib para realização de ação no Dia das Crianças (Presente na Estrutura)
+
+14. Representantes do NOL participam de capacitação internacional sobre prevenção à lavagem de dinheiro (Presente na Estrutura)
+
+15. LOTEP recebe visita institucional da LOTERN (Presente na Estrutura)
+
+16. Paraíba fortalece regulação com nova Portaria de Jogo Responsável da LOTEP (Presente na Estrutura)
+
+17. Paraíba publica Portaria de Prevenção à Lavagem de Dinheiro em Loterias (Presente na Estrutura)
+
+18. Lotep se reúne com Instituto Futebol de Rua e Secretaria de Esportes de João Pessoa (Presente na Estrutura)
+
+19. PRORROGAÇÃO | Aviso de Dispensa em razão de valor - material de limpeza e higiene (Presente na Estrutura)
+
+20. Lotep patrocina os times da Paraíba na Taça das Favelas Brasil 2025 (Presente na Estrutura)
+
+21. Doe sangue, salve vidas: Lotep apoia campanha do Hemocentro da Paraíba (Presente na Estrutura)
+
+22. Lotep incentiva esporte e bem-estar com patrocínio à JP City Half Marathon 2025 (Presente na Estrutura)
+
+23. Equipe de Comunicação da Lotep realiza ensaio fotográfico solidário no Projeto Na Contramão do Mundo (Presente na Estrutura)
+
+24. Prorrogação do AVISO DE DISPENSA EM RAZÃO DE VALOR (Presente na Estrutura)
+
+25. Lotep recebe representante da Comunidade Doce Mãe de Deus e avalia parceria (Presente na Estrutura)
+
+26. Lotep recebe representante da Comunidade Doce Mãe de Deus e avalia parceria (Presente na Estrutura)
+
+27. Lotep participa de campanha solidária e reforça parceria com o Hemocentro da Paraíba (Presente na Estrutura)
+
+28. Lotep visita projetos sociais do 1º BPM e reforça compromisso com ações de inclusão e cidadania (Presente na Estrutura)
+
+29. Lotep participa do BiS Brasília 2025 (Presente na Estrutura)
+
+30. Lotep participa de workshop internacional sobre certificação antilavagem de dinheiro promovido pela CIBELAE (Presente na Estrutura)
+
+31. Lotep participa da WLA Responsible Gaming Week 2025 e reforça compromisso com o Jogo Responsável (Presente na Estrutura)
+
+32. Lotep participa do Summit de IA para Contratações Públicas (Presente na Estrutura)
+
+33. Lotep patrocina a transmissão de jogo do Espectros pela Rádio Tabajara (Presente na Estrutura)
+
+34. Lotep participa do 5º Seminário Norte/Nordeste de Licitações e Contratos (Presente na Estrutura)
+
+35. Lotep recebe visita do Projeto Social Manasés (Presente na Estrutura)
+
+36. Lotep participa da 1ª Corrida Universitária Solidária na UFPB (Presente na Estrutura)
+
+37. Lotep leva mensagem de Jogo Responsável à Expofeira Paraíba Agronegócios (Presente na Estrutura)
+
+38. Lotep realiza ação de Jogo Responsável no ODE, em João Pessoa (Presente na Estrutura)
+
+39. Procurador-geral de Justiça Leonardo Quintans toma posse no Conselho Administrativo da Lotep (Presente na Estrutura)
+
+40. Servidores Lotep participam de curso sobre processos de execução da despesa no SIAF 4.0 (Presente na Estrutura)
+
+41. Loteria do Estado da Paraíba inaugura o “Espaço Lotep”, estúdio moderno para sorteios ao vivo (Presente na Estrutura)
+
+42. Nota Cidadã divulga os 31 ganhadores de setembro (Presente na Estrutura)
+
+43. Nota Cidadã de agosto premia 31 paraibanos com R$ 100 mil (Presente na Estrutura)
+
+44. Lotep apoia o XVII Congresso Nacional da Pastoral Familiar em João Pessoa (Presente na Estrutura)
+
+45. Lotep promove ações de conscientização sobre jogo responsável no Setembro Amarelo (Presente na Estrutura)
+
+46. Lotep participa do 3º Encontro da Rede PB Digital no Sebrae-PB (Presente na Estrutura)
+
+47. Lotep patrocina transmissão de jogo do Espectros pela Rádio Tabajara (Presente na Estrutura)
+
+48. Aviso de dispensa em razão de valor - material de limpeza e higiene (Presente na Estrutura)
+
+49. Lotep participa do  5º Seminário Nacional de Controle Interno nas Contratações Públicas (Presente na Estrutura)
+
+50. Prêmio Afrafep de Educação Fiscal divulga  vencedores de 2025 (Presente na Estrutura)
+
+51. Lotep e Secretaria de Saúde discutem ações conjuntas para fortalecimento do Jogo Responsável (Presente na Estrutura)
+
+52. Lotep recebe representantes do Projeto Banco Mais (Presente na Estrutura)
+
+53. Lotep patrocina premiação do Desafio Nota Mil e reforça compromisso com a educação paraibana (Presente na Estrutura)
+
+54. 1ª reunião do NOL acontece nesta segunda-feira (28) (Presente na Estrutura)
+
+55. Aviso de dispensa em razão de valor: materiais de consumo (Presente na Estrutura)
+
+56. Lotep celebra parceria com o GEsAP em evento de 6 anos do grupamento (Presente na Estrutura)
+
+57. Lotep participa da CGS Recife 2025 (Presente na Estrutura)
+
+58. Lotep visita a Casa de Apoio ISMI Social, em Campina Grande (Presente na Estrutura)
+
+59. LOTEP lança série “Antes de Apostar” para promover o jogo responsável na Paraíba (Presente na Estrutura)
+
+60. Lotep visita Associação Aurineth Alves, em Campina Grande (Presente na Estrutura)
+
+61. Taça das Favelas PB 2025 tem seus finalistas definidos para a final estadual (Presente na Estrutura)
+
+62. Lotep apoia a Copa João Pessoa de Futebol Amador (Presente na Estrutura)
+
+63. Lotep participa da Inauguração do Instituto AUT (Presente na Estrutura)
+
+64. Lotep marca presença no Open Conde de Jiu-Jitsu (Presente na Estrutura)
+
+65. Paraíba define delegação da Taça das Favelas 2025 em live na Lotep (Presente na Estrutura)
+
+66. Lotep acompanha a grande final da Taça das Favelas PB 2025 no Almeidão (Presente na Estrutura)
+
+67. Lotep participa da 4ª edição da SEPOG (Presente na Estrutura)
+
+68. Lotep é homenageada no 1º Simpósio de Educação Física e Qualidade de Vida da PMPB (Presente na Estrutura)
+
+69. Prêmio AFRAFEP de Educação Fiscal entra na fase final de seleção dos projetos (Presente na Estrutura)
+
+70. Lotep realiza visita institucional à Lottopar (Presente na Estrutura)
+
+71. Lotep apoia Festival Mêi Mundo 2025 na UFPB (Presente na Estrutura)
+
+72. Servidores da LOTEP recebem certificados do 14º CAAP promovido pelo TCE-PB (Presente na Estrutura)
+
+73. LOTEP participa da Semana Nacional de Administração Orçamentária e Financeira em Brasília (Presente na Estrutura)
+
+74. LOTEP cria Comissão de Jogo Responsável para reforçar regulação e proteção no setor de apostas na Paraíba (Presente na Estrutura)
+
+75. Lotep promove 2ª edição da Corrida Aposte na Saúde em parceria com a Afrafep (Presente na Estrutura)
+
+76. Aviso de dispensa em razão de valor: link dedicado à internet (Presente na Estrutura)
+
+77. Lotep participa da segunda reunião do Grupo de Trabalho da SPA para criação do Sistema Nacional de Apostas (SINAPO) (Presente na Estrutura)
+
+78. Lotep apoia Corrida da Vitória em Guarabira (Presente na Estrutura)
+
+79. Lotep recebe representantes do projeto Pequeno Carcará (Presente na Estrutura)
+
+80. Lotep apresenta ações de combate ao jogo ilegal no I Seminário Estadual da Polícia Civil (Presente na Estrutura)
+
+81. Comunicado oficial: empresa SANASORTE realiza sorteio não homologado (Presente na Estrutura)
+
+82. Lotep e Afrafep realizam 2ª Corrida Aposte na Saúde em João Pessoa (Presente na Estrutura)
+
+83. 1º Semestre de 2025 do Nota Cidadã paga mais de R$570 mil para ganhadores (Presente na Estrutura)
+
+84. Lotep participa de mais uma reunião do Grupo de Trabalho da Secretaria de Prêmios e Apostas (Presente na Estrutura)
+
+85. Lotep visita o Instituto PaliAtivo em João Pessoa (Presente na Estrutura)
+
+86. Lotep participa da abertura da 3ª Edição da Copa Paraíba de Basquete em Cadeira de Rodas (Presente na Estrutura)
+
+87. Lotep apoia 1ª edição da Corrida da Vitória, em Guarabira (Presente na Estrutura)
+
+88. Lotep firma parceria com a Secretaria de Segurança para fortalecer ações na Paraíba (Presente na Estrutura)
+
+89. Lotep cria Comissão de Ética e Conduta Profissional em cumprimento a Decreto Estadual (Presente na Estrutura)
+
+90. Lotep disponibiliza serviços aos cidadãos no Portal Paraíba Digital (Presente na Estrutura)
+
+91. Lotep apoia 1ª Corrida Universitária Solidária na UFPB (Presente na Estrutura)
+
+92. Lotep entrega kits de futebol para alunos do Projeto Marretinha (Presente na Estrutura)
+
+93. Nota Cidadã divulga os 31 ganhadores do mês de novembro (Presente na Estrutura)
+
+94. Aviso de dispensa em razão de valor -   PROCESSO PBDOC Nº 2024/00884 (Presente na Estrutura)
+
+95. NOTA OFICIAL: Empresa Favelas da Sorte (Trimbet Serviços Ltda.) (Presente na Estrutura)
+
+96. Programa Nota Cidadã divulga os 31 ganhadores do mês de dezembro (Presente na Estrutura)
+
+97. Nota Cidadã: confira o calendário de sorteios de 2025 (Presente na Estrutura)
+
+98. Programa Nota Cidadã realiza primeiro sorteio do ano (Presente na Estrutura)
+
+99. Aviso de dispensa em razão de valor - aquisição de gêneros alimentícios (Presente na Estrutura)
+
+100. Nota Cidadã entrega carro ao ganhador do sorteio extra de janeiro (Presente na Estrutura)
+
+101. Nota Cidadã: conheça os ganhadores do sorteio de março (Presente na Estrutura)
+
+102. Lotep participa do maior evento de compras públicas do País (Presente na Estrutura)
+
+103. Aviso de dispensa em razão de valor: aquisição de tintas para manutenção predial (Presente na Estrutura)
+
+104. Nota Cidadã divulga os 31 ganhadores do sorteio do mês de abril (Presente na Estrutura)
+
+105. Nota Cidadã divulga os 31 ganhadores de fevereiro (Presente na Estrutura)
+
+106. Aviso de dispensa em razão de valor: prorrogação do prazo para aquisição de tintas (Presente na Estrutura)
+
+107. Nota Cidadã realiza o 65º sorteio nesta terça-feira (20) (Presente na Estrutura)
+
+108. Nota Cidadã divulga os 31 ganhadores do sorteio de junho (Presente na Estrutura)
+
+109. NOTA OFICIAL (Presente na Estrutura)
+
+110. LOTEP participa da Semana Nacional de Estudos Avançados de Contratos Administrativos (Presente na Estrutura)
+
+111. Lotep fortalece compromisso com a sustentabilidade e o jogo responsável em seminário internacional (Presente na Estrutura)
+
+112. Lotep apoia a 3ª Edição da Copa Paraíba de Basquete em Cadeira de Rodas (Presente na Estrutura)
+
+113. EDITAL N° 003/2023: Reagendamento e Convocação para Prova de Conceito (Presente na Estrutura)
+
+114. EDITAL N° 004/2023: Decisão de Recurso Decorrente à Habilitação Prévia (Presente na Estrutura)
+
+115. EDITAL N° 004/2023: Habilitação Documental e Convocação POC (Presente na Estrutura)
+
+116. Programa Nota Cidadã divulga os 31 ganhadores do mês de março (Presente na Estrutura)
+
+117. Programa Nota Cidadã divulga os 31 ganhadores do mês de abril (Presente na Estrutura)
+
+118. LOTEP marca presença no Brazilian iGaming Summit em São Paulo (Presente na Estrutura)
+
+119. Nota Cidadã divulga os 31 ganhadores do mês de maio (Presente na Estrutura)
+
+120. Nota Cidadã divulga os 31 ganhadores do mês de junho (Presente na Estrutura)
+
+121. Compras no mês do São João e dos Namorados concorrem a R$ 100 mil em prêmios (Presente na Estrutura)
+
+122. BILHETE TRADICIONAL LOTEP - 40 DEZENAS SORTEADAS DIA 23/09/2022 (Presente na Estrutura)
+
+123. NOTA CIDADÃ: ganhadores deixaram de resgatar R$ 112 mil em dinheiro (Presente na Estrutura)
+
+124. Instrução Normativa: Regulamentação das Atividades Lotéricas no Estado (Presente na Estrutura)
+
+125. Nota Cidadã divulga os 31 ganhadores do mês de agosto (Presente na Estrutura)
+
+126. Aviso de dispensa em razão de valor - PROCESSO PBDOC Nº 2024/00685 (Presente na Estrutura)
+
+127. LOTEP anuncia 12 vagas de estágio para estudantes da UFPB (Presente na Estrutura)
+
+128. Nota Cidadã divulga os 31 ganhadores do mês de setembro (Presente na Estrutura)
+
+129. Programa Nota Cidadã adia o 58º sorteio para o dia 31 de outubro (Presente na Estrutura)
+
+130. LOTEP divulga lista de estudantes selecionados para vagas de estágio (Presente na Estrutura)
+
+131. Nota Cidadã divulga os 31 ganhadores do sorteio do mês de outubro (Presente na Estrutura)
+
+132. Portaria altera procedimentos operacionais relativos ao Nota Cidadã (Presente na Estrutura)
+
+133. LOTEP e SEFAZ-PB participam do XVIII Congresso CIBELAE (Presente na Estrutura)
+
+134. Edital 004/23 - LOTEP credencia soluções de pagamento (Presente na Estrutura)
+
+135. Edital 004/23 - LOTEP prorroga prazo de habilitação (Presente na Estrutura)
+
+136. LOTEP realiza estudos técnicos para modelagem de serviços de loteria (Presente na Estrutura)
+
+137. Nota Cidadã divulga ganhadores do sorteio de dezembro (Presente na Estrutura)
+
+138. SEFAZ divulga cronograma do Nota Cidadã em 2024 (Presente na Estrutura)
+
+139. Ganhadores têm até quarta-feira (17) para resgatar prêmio (Presente na Estrutura)
+
+140. Nota Cidadã: sorteio será em 22/01 no Espaço Cultural (Presente na Estrutura)
+
+141. Edital 003/2023: resultado da habilitação e prova de conceito (Presente na Estrutura)
+
+142. Edital 003/2023: resultado prévio da habilitação documental (Presente na Estrutura)
+
+143. LOTEP realiza estudos técnicos para modelagem de serviços de loteria (Presente na Estrutura)
+
+144. Conheça os ganhadores de janeiro do Nota Cidadã (Presente na Estrutura)
+
+145. Confira resultado prévio da habilitação documental do Edital 003/2023 (Presente na Estrutura)
+
+146. Edital 003/2023: resultado da habilitação e prova de conceito (Presente na Estrutura)
+
+147. Membros do Conselho Administrativo da LOTEP tomam posse (Presente na Estrutura)
+
+148. EDITAL N° 003/2023: Reagendamento e Convocação para Prova de Conceito (Presente na Estrutura)
+
+149. EDITAL N° 004/2023: Habilitação Documental e Convocação para POC (Presente na Estrutura)
+
+150. EDITAL N° 004/2023: Habilitação em caráter definitivo e Convocação para POC (Presente na Estrutura)
+
+151. Nota Cidadã divulga os 31 ganhadores do mês de fevereiro (Presente na Estrutura)
+
+152. Programa Nota Cidadã adia o 53º sorteio para o dia 29 de maio (Presente na Estrutura)
+
+153. EDITAL Nº 004/2023: Resultado dos credenciados (Presente na Estrutura)
+
+154. Nota Cidadã: programa sorteia mais R$ 100 mil em prêmios em junho (Presente na Estrutura)
+
+155. Portaria da LOTEP convoca agentes lotéricos para credenciamento (Presente na Estrutura)
+
+156. Em abril, cidadãos paraibanos concorrem a R$ 100 mil em prêmios (Presente na Estrutura)
+
+157. Confira o funcionamento da LOTEP neste feriado de Tiradentes (21/04) (Presente na Estrutura)
+
+158. LOTEP convida empresas de segurança eletrônica para visita técnica (Presente na Estrutura)
+
+159. Loteria do Estado da Paraíba lança edital de Loteria Passiva (Presente na Estrutura)
+
+160. Loteria do Estado da Paraíba lança edital de Loteria Passiva (Presente na Estrutura)
+
+161. Loteria do Estado da Paraíba lança edital de Loteria Passiva (Presente na Estrutura)
+
+162. LOTEP retifica convocação de empresa publicada no Diário Oficial do Estado (Presente na Estrutura)
+
+163. Projeto de Lei sinaliza transformações para a LOTEP (Presente na Estrutura)
+
+164. Nota Cidadã desta terça-feira tem horário antecipado (Presente na Estrutura)
+
+165. Nota Cidadã divulga os 31 ganhadores do mês de junho (Presente na Estrutura)
+
+166. Sancionada a lei que regulamenta as atividades da LOTEP (Presente na Estrutura)
+
+167. Nota Cidadã divulga os 31 ganhadores do mês de julho (Presente na Estrutura)
+
+168. Trinta ganhadores não entregam documentos para resgatar a premiação (Presente na Estrutura)
+
+169. Nota Cidadã divulga os 31 ganhadores do mês de agosto (Presente na Estrutura)
+
+170. LOTEP lança edital de credenciamento na modalidade Quota Fixa (Presente na Estrutura)
+
+171. Governo da Paraíba realiza 47º sorteio do Nota Cidadã (Presente na Estrutura)
+
+172. Nota Cidadã divulga os 21 ganhadores do mês de agosto (Presente na Estrutura)
+
+173. Nota Cidadã: compras em setembro no comércio paraibano concorrem a R$ 60 mil em prêmios (Presente na Estrutura)
+
+174. Sorteios do Programa Nota Cidadã serão transmitidos pela Rádio Tabajara (Presente na Estrutura)
+
+175. Nota Cidadã divulga os 21 ganhadores do mês de setembro (Presente na Estrutura)
+
+176. Governo da Paraíba realiza 34º Sorteio do Nota Cidadã nesta segunda-feira (31) (Presente na Estrutura)
+
+177. Nota Cidadã divulga os 21 ganhadores de outubro (Presente na Estrutura)
+
+178. 35º Sorteio do NOTA CIDADÃ é adiado para o dia 23 de novembro (Presente na Estrutura)
+
+179. Nota Cidadã divulga os 21 ganhadores do mês de novembro (Presente na Estrutura)
+
+180. 36º Sorteio do NOTA CIDADÃ é adiado para o dia 28 de dezembro (Presente na Estrutura)
+
+181. Nota Cidadã divulga os 21 ganhadores do mês de dezembro (Presente na Estrutura)
+
+182. Sefaz-PB publica cronograma dos sorteios do Nota Cidadã 2023 com R$ 1,2 milhão em prêmios (Presente na Estrutura)
+
+183. Nota Cidadã divulga os 31 ganhadores do 1º sorteio do ano (Presente na Estrutura)
+
+184. Nota Cidadã: compras em fevereiro concorrem a R$ 100 mil (Presente na Estrutura)
+
+185. Nota Cidadã divulga os 31 ganhadores do mês de fevereiro (Presente na Estrutura)
+
+186. Loteria do Estado da Paraíba lança edital de Loteria Instantânea (Presente na Estrutura)
+
+187. Confira os nomes dos 31 ganhadores do mês de março (Presente na Estrutura)
+
+188. Loteria Instantânea: confira o resultado preliminar do edital (Presente na Estrutura)
+
+189. Portaria da LOTEP convoca agentes lotéricos para credenciamento (Presente na Estrutura)
+
+190. Nota Cidadã divulga os 31 ganhadores do mês de abril (Presente na Estrutura)
+
+191. Lotep participa do maior evento de compras públicas do País (Presente na Estrutura)
+
+192. INFORMATIVO - DECRETO Nº 41.979/2021 DE 06 DE DEZEMBRO DE 2021 (Presente na Estrutura)
+
+193. Programa Nota Cidadã divulga os 21 ganhadores de dezembro (Presente na Estrutura)
+
+194. SEFAZ divulga cronograma dos sorteios do Nota Cidadã para 2022 (Presente na Estrutura)
+
+195. Nota Cidadã divulga os 21 ganhadores do mês de Janeiro (Presente na Estrutura)
+
+196. Operação policial apreende 20 máquinas caça-níqueis e prende oito homens na Paraíba (Presente na Estrutura)
+
+197. Nota Cidadã divulga os 21 ganhadores de fevereiro (Presente na Estrutura)
+
+198. Motorista de Zabelê é o primeiro ganhador do município no Nota Cidadã (Presente na Estrutura)
+
+199. Nota Cidadã divulga os 21 ganhadores de março (Presente na Estrutura)
+
+200. Visita a Casa da Criança Drº João Moura e Instituto São Vicente de Paulo (Presente na Estrutura)
+
+201. Dona de casa de João Pessoa recebe prêmio especial do Nota Cidadã de fevereiro (Presente na Estrutura)
+
+202. Nota Cidadã divulga os 21 ganhadores de abril (Presente na Estrutura)
+
+203. Estudante de Desterro é o primeiro ganhador do município no Nota Cidadã (Presente na Estrutura)
+
+204. Nota Cidadã divulga os 21 ganhadores de maio (Presente na Estrutura)
+
+205. Motoboy de João Pessoa recebe prêmio especial de R$ 20 mil do Nota Cidadã de abril (Presente na Estrutura)
+
+206. Nota Cidadã divulga os 21 ganhadores do mês junino (Presente na Estrutura)
+
+207. Nota Cidadã chega a 120 mil cadastrados ativos na Paraíba (Presente na Estrutura)
+
+208. AVISO DE DISPENSA DE LICITAÇÃO (Presente na Estrutura)
+
+209. Nota Cidadã divulga os 21 ganhadores do mês de julho (Presente na Estrutura)
+
+210. Nota Cidadã: no mês dos Pais compras no comércio paraibano com CPF concorrem a R$ 60 mil em prêmios (Presente na Estrutura)
+
+211. COMUNICADO DE ERRATA DO GANHADOR NO PROGRAMA NOTA CIDADÃ (Presente na Estrutura)
+
+212. COMUNICADO OFICIAL - DECRETO Nº 41.219 DE 30 DE ABRIL DE 2021 (Presente na Estrutura)
+
+213. Loteria da Paraíba ingressa na CIBELAE como novo membro regular (Presente na Estrutura)
+
+214. Nota Cidadã divulga os 21 ganhadores do mês de maio (Presente na Estrutura)
+
+215. COMUNICADO OFICIAL - DECRETO Nº 41.269 DE 18 DE MAIO DE 2021 (Presente na Estrutura)
+
+216. COMUNICADO OFICIAL - DECRETO Nº 41.323 DE 02 DE JUNHO DE 2021 (Presente na Estrutura)
+
+217. SEJEL e LOTEP discutem projeto para apoiar e fortalecer o paradesporto (Presente na Estrutura)
+
+218. Programa Nota Cidadã divulga os 21 ganhadores do mês de junho (Presente na Estrutura)
+
+219. Equipamentos de jogos de azar são apreendidos durante operação, na Paraíba (Presente na Estrutura)
+
+220. Nota Cidadã divulga os 21 ganhadores do mês de julho (Presente na Estrutura)
+
+221. Nota Cidadã: professora de Campina Grande recebe prêmio especial de R$ 20 mil do mês de julho (Presente na Estrutura)
+
+222. COMUNICADO OFICIAL - DECRETO Nº 41.461 DE 31 DE JULHO DE 2021 (Presente na Estrutura)
+
+223. Nota Cidadã divulga os 21 ganhadores do mês de agosto (Presente na Estrutura)
+
+224. Loteria Nacional da Inglaterra veicula campanha sobre Jogos Olímpicos de Tóquio (Presente na Estrutura)
+
+225. Programa Nacional de Prevenção a Corrupção (Presente na Estrutura)
+
+226. Programa Nota Cidadã divulga os 21 ganhadores de setembro (Presente na Estrutura)
+
+227. Lotep e Sejel firmam parceria para apoiar o paradesporto no Estado (Presente na Estrutura)
+
+228. Programa Nota Cidadã divulga os 21 ganhadores de outubro (Presente na Estrutura)
+
+229. Nota Cidadã tem datas dos sorteios de novembro e dezembro alteradas (Presente na Estrutura)
+
+230. Programa Nota Cidadã divulga os 21 ganhadores de novembro (Presente na Estrutura)
+
+231. Em parceria com a Afrafep LOTEP vai realizar um passeio ciclístico (Presente na Estrutura)
+
+232. Nota Cidadã divulga os 21 ganhadores do último sorteio de 2020 (Presente na Estrutura)
+
+233. Nota Cidadã divulga os 21 ganhadores do 1º Sorteio de 2021 (Presente na Estrutura)
+
+234. Pagamento aos ganhadores do Nota Cidadã de janeiro será realizado até o dia 10 de fevereiro (Presente na Estrutura)
+
+235. BNDES publica pedido de informações para contrato de estruturação das apostas esportivas (Presente na Estrutura)
+
+236. Comunicado Oficial Carnaval 2021-2-1 (Presente na Estrutura)
+
+237. Nota Cidadã sorteia os 21 ganhadores de fevereiro (Presente na Estrutura)
+
+238. Governo da Paraíba regulamenta exploração do uso de loterias como prestação de serviço público (Presente na Estrutura)
+
+239. Nota Cidadã paga prêmios aos ganhadores do mês de fevereiro (Presente na Estrutura)
+
+240. COMUNICADO OFICIAL -  Nº 41.053 DE 23 DE FEVEREIRO DE 2021 (Presente na Estrutura)
+
+241. Nota Cidadã divulga os 21 ganhadores do mês de março (Presente na Estrutura)
+
+242. COMUNICADO OFICIAL -  DECRETO Nº 41.086 DE 09 DE MARÇO DE 2021 (Presente na Estrutura)
+
+243. Com sinal verde do STF, governos estaduais planejam lançar loterias (Presente na Estrutura)
+
+244. Paraíba é destaque em revista nacional de economia, estado tem loteria regulamentada e estuda ampliar ações (Presente na Estrutura)
+
+245. Reformulação da Loteria do Estado da Paraíba - LOTEP (Presente na Estrutura)
+
+246. Razuk terá de devolver R$ 200 mil de Amarok após denúncia de sorteio ilegal (Presente na Estrutura)
+
+247. COMUNICADO OFICIAL - DECRETO Nº 41.120 DE 25 DE MARÇO DE 2021 (Presente na Estrutura)
+
+248. Sorteio ilegal - LOTEP notifica sorteios no Instagram (Presente na Estrutura)
+
+249. Nota Cidadã divulga os 21 ganhadores do mês de abril (Presente na Estrutura)
+
+250. SORTEIO ILEGAL - LOTEP faz operação e notifica empresas por sorteio ilegal no sertão (Presente na Estrutura)
+
+251. COMUNICADO OFICIAL - DECRETO Nº 41.175 DE 17 DE ABRIL DE 2021 (Presente na Estrutura)
+
+252. CONTEMPLADOS NO CONCURSO 0115 - MARÇO - 2020 (Presente na Estrutura)
+
+253. Com mais um recorde de participantes, Governo da Paraíba realiza 7º sorteio da Nota Cidadã nesta sexta-feira (10) (Presente na Estrutura)
+
+254. Nota Cidadã divulga os 21 ganhadores dos prêmios em dinheiro de julho (Presente na Estrutura)
+
+255. Nota cidadã entrega prêmio especial ao ganhador de R$ 20 mil em Caturité (Presente na Estrutura)
+
+256. Programa Nota Cidadã: compras até 31 de agosto com CPF concorrem a R$ 60 mil em prêmios (Presente na Estrutura)
+
+257. CONTEMPLADOS NO CONCURSO 07- JULHO - 2020 (SORTE SUA) (Presente na Estrutura)
+
+258. Nota Cidadã divulga os 21 ganhadores dos prêmios do mês de agosto (Presente na Estrutura)
+
+259. Cidadão de Sapé é o primeiro a ganhar prêmio de R$ 20 mil do Nota Cidadã (Presente na Estrutura)
+
+260. COMUNICADO OFICIAL 7 DE SETEMBRO (Dia da Independência do Brasil) (Presente na Estrutura)
+
+261. Nota Cidadã: compras até 30 de setembro com CPF concorrem a R$ 60 mil em prêmios em dinheiro (Presente na Estrutura)
+
+262. Governo da Paraíba realiza 9º Sorteio do Nota Cidadão nesta quinta-feira (10) com recorde de participantes (Presente na Estrutura)
+
+263. Nota Cidadã divulga os 21 ganhadores de setembro (Presente na Estrutura)
+
+264. Nota Cidadã divulga os 21 ganhadores de outubro com R$ 60 mil em prêmios (Presente na Estrutura)
+
+265. Vigilante recebe prêmio de R$ 20 mil do Nota Cidadã em João Pessoa (Presente na Estrutura)
+
+266. COMUNICADO OFICIAL (Presente na Estrutura)
+
+267. Nota Cidadã divulga os 21 ganhadores de novembro com R$ 60 mil em prêmios (Presente na Estrutura)
+
+268. Programa Nota Cidadã entrega prêmios do mês de novembro (Presente na Estrutura)
+
+269. Nota Cidadã: compras de fim de ano concorrem a R$ 60 mil em prêmios em dinheiro (Presente na Estrutura)
+
+270. COMUNICADO OFICIAL (Presente na Estrutura)
+
+271. Nota Cidadã faz último sorteio do ano nesta quinta-feira (10) (Presente na Estrutura)
+
+272. CONTEMPLADOS NO CONCURSO 0112 / DEZEMBRO / 2019 (Presente na Estrutura)
+
+273. BILHETE SORTE SUA JANEIRO 2020 (Presente na Estrutura)
+
+274. Bilhete Sorte Sua de Fevereiro 2020 já está sendo vendido nos pontos credenciados (Presente na Estrutura)
+
+275. CONTEMPLADOS NO CONCURSO 0113 / JANEIRO / 2020 (Presente na Estrutura)
+
+276. Nota Cidadã: compras realizadas até 29 de fevereiro com CPF concorrem a prêmios que somam R$ 60 mil (Presente na Estrutura)
+
+277. Os ganhadores do 1º Sorteio da campanha Nota Cidadã (Presente na Estrutura)
+
+278. A Campanha Nota Cidadã realizou o 2º Sorteio (Presente na Estrutura)
+
+279. COMUNICADO OFICIAL (FERIADO DO PERÍODO CARNAVALESCO) (Presente na Estrutura)
+
+280. Campanha Nota Cidadã entrega prêmios aos ganhadores do 2º Sorteio do ano (Presente na Estrutura)
+
+281. Bilhete Sorte Sua de Março 2020 já está sendo vendido nos pontos credenciados (Presente na Estrutura)
+
+282. CONTEMPLADOS NO CONCURSO 0114 - FEVEREIRO - 2020 (Presente na Estrutura)
+
+283. NOTA SOBRE 3º SORTEIO DA NOTA CIDADÃ (Presente na Estrutura)
+
+284. Campanha Nota Cidadã realiza 3º sorteio nesta sexta-feira (13) e divulga os nomes dos ganhadores (Presente na Estrutura)
+
+285. COMUNICADO OFICIAL  (BILHETE "SORTE SUA") (Presente na Estrutura)
+
+286. COMUNICADO OFICIAL (PORTARIA N° 008/2020-LOTEP) (Presente na Estrutura)
+
+287. Nota Cidadã: compras realizadas até 30 de abril com CPF concorrem a prêmios que somam R$ 60 mil (Presente na Estrutura)
+
+288. Governo da Paraíba realiza 4º sorteio da Nota Cidadã com transmissão online (Presente na Estrutura)
+
+289. Campanha Nota Cidadã amplia forma de pagamento aos ganhadores (Presente na Estrutura)
+
+290. Programa Nota Cidadã faz transferência bancária de prêmios aos ganhadores (Presente na Estrutura)
+
+291. COMUNICADO OFICIAL (PORTARIA N° 009/2020-LOTEP) (Presente na Estrutura)
